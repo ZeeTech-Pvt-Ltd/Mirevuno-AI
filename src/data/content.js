@@ -9,7 +9,7 @@ export const SITE_URL = 'https://mirevuno-ai.com'
 
 export const CONTACT_EMAIL = 'support@mirevuno-ai.com'
 
-export const FORM_ENDPOINT = 'https://meridianc-au.com/homeMailAction.php'
+export const FORM_ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 export const OFFER_NAME = 'MirevunoAI-Site'
 
 // Header menu. `to` renders a router link, `href` a home-page anchor.

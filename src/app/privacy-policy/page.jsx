@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
         <p>
           This Privacy Policy sets out how Mirevuno AI ("we", "us", "our") gathers, uses and
           safeguards your personal information when you use our website and platform. Protecting
-          your privacy in line with applicable Australian privacy laws is a commitment we take
+          your privacy in line with applicable privacy laws is a commitment we take
           seriously.
         </p>
       </LegalSection>

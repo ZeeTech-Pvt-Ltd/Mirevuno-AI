@@ -90,7 +90,6 @@ export default function Testimonials() {
     <section className="section section--tint">
       <div className="container">
         <div className="section-head" data-reveal>
-          <span className="eyebrow">Member stories</span>
           <h2>Voices from our community</h2>
           <p>Verified feedback from Mirevuno AI members across the globe.</p>
         </div>

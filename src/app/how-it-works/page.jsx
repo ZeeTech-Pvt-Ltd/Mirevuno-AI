@@ -5,9 +5,9 @@ import { FAQ_QUICK_CARDS, STEPS } from '../../data/content'
 import { pageMeta } from '../../lib/meta'
 
 export const metadata = pageMeta({
-  title: 'How It Works - Mirevuno AI | Start Trading in 3 Steps',
+  title: 'How It Works - Mirevuno AI | Start Trading in 4 Steps',
   description:
-    'How Mirevuno AI works - create a free account, add funds from 347 A$ and start trading crypto, forex and more in three simple steps.',
+    'How Mirevuno AI works - create a free account, add funds from $347 and start trading crypto, forex and more in four simple steps.',
   path: '/how-it-works',
 })
 
@@ -28,7 +28,7 @@ export default function HowItWorks() {
               How it works
             </span>
             <h1>
-              Your first trade in <span className="gradient-text">three steps</span>
+              Your first trade in <span className="gradient-text">four steps</span>
             </h1>
             <p className="hero__sub">
               From creating a free account to your first completed trade - Mirevuno AI keeps the
@@ -51,11 +51,11 @@ export default function HowItWorks() {
         <div className="container">
           <div className="section-head" data-reveal>
             <span className="eyebrow">The process</span>
-            <h2>Three steps, zero confusion</h2>
+            <h2>Four steps, zero confusion</h2>
             <p>Sign up, add funds and trade - the whole journey takes minutes.</p>
           </div>
 
-          <div className="steps" data-reveal-grid>
+          <div className="steps steps--4" data-reveal-grid>
             {STEPS.map(({ title, text }, i) => (
               <div className="step" data-reveal key={title}>
                 <span className="step__num" aria-hidden="true">

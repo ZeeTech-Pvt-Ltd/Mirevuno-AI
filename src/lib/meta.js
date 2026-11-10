@@ -15,7 +15,7 @@ export function pageMeta({ title, description, path }) {
       description,
       url,
       images: [{ url: `${SITE_URL}/og-image.png`, width: 1200, height: 630 }],
-      locale: 'en_AU',
+      locale: 'en',
     },
     twitter: {
       card: 'summary_large_image',

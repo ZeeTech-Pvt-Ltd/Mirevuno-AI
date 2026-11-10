@@ -37,7 +37,7 @@ export default function TermsOfUse() {
 
       <LegalSection heading="4. Deposits and Withdrawals">
         <p>
-          The minimum deposit is 347 A$. Withdrawal requests can be made at any time from your
+          The minimum deposit is $347. Withdrawal requests can be made at any time from your
           dashboard and are typically processed within 24–48 hours. Additional verification may be
           requested for security and compliance purposes.
         </p>

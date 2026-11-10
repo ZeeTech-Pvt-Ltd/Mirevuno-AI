@@ -1,6 +1,5 @@
-import Link from 'next/link'
-
-// Closing conversion panel on the violet gradient, above the footer.
+// Doc section 13 - closing conversion panel on the violet gradient,
+// above the footer.
 export default function FinalCta() {
   return (
     <section className="section section--tight" id="register-final">
@@ -8,21 +7,19 @@ export default function FinalCta() {
         <div className="cta-final" data-reveal>
           <div>
             <h2>
-              Ready to begin your <span className="accent">trading journey?</span>
+              Your Next Trade Deserves <span className="accent">a Plan</span>
             </h2>
             <p className="cta-final__sub">
-              Join the 4m+ members already trading with Mirevuno AI. Opening a free account takes
-              minutes - and no experience is required.
+              Open your Mirevuno AI account today and get clear, explained trade ideas while you
+              stay in full control of every decision.
             </p>
 
             <div className="cta-final__actions">
               <a className="btn btn--amber" href="#register">
-                Register
+                Get Started Free
               </a>
-              <Link href="/contact-us" className="btn btn--ghost-dark">
-                Contact Us
-              </Link>
             </div>
+            <p className="cta-final__micro">Takes 2 minutes · Free to sign up</p>
           </div>
         </div>
       </div>

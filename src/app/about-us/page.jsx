@@ -144,8 +144,8 @@ export default function AboutUs() {
           </div>
 
           <p className="about-closing" data-reveal>
-            Whatever your level of experience, Mirevuno AI is built to help Australians trade with
-            clarity. From a first crypto purchase to a diversified portfolio spanning forex,
+            Whatever your level of experience, Mirevuno AI is built to help traders everywhere
+            trade with clarity. From a first crypto purchase to a diversified portfolio spanning forex,
             shares and commodities, the platform unites analysis, execution and account controls
             in one place - leaving you free to focus on the decisions that matter.
           </p>

@@ -55,8 +55,8 @@ export default function Footer() {
           <div className="site-footer__brand">
             <Logo />
             <p>
-              {BRAND} is an online trading platform created for Australians - uniting a broad
-              range of markets with tools designed to make trading accessible to all.
+              {BRAND} is an online trading platform created for traders worldwide - uniting a
+              broad range of markets with tools designed to make trading accessible to all.
             </p>
             <div className="site-footer__contact">
               <span>Contact us:</span>
@@ -88,7 +88,7 @@ export default function Footer() {
 
           <div className="site-footer__cta">
             <h2>Get started</h2>
-            <p>Open a free account and begin trading from a minimum deposit of 347 A$.</p>
+            <p>Open a free account and begin trading from a minimum deposit of $347.</p>
             <a href="#register" className="btn btn--amber" onClick={handleRegister}>
               Register
             </a>

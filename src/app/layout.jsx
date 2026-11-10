@@ -21,9 +21,9 @@ const inter = Inter({
   display: 'swap',
 })
 
-const SITE_TITLE = 'Mirevuno AI - Official AI Trading Platform for Australia'
+const SITE_TITLE = 'Mirevuno AI - Official AI Trading Platform'
 const SITE_DESCRIPTION =
-  "Mirevuno AI - Australia's online trading platform. Trade crypto, forex, shares and more with AI-powered analysis and round-the-clock access."
+  "Mirevuno AI - a global online trading platform. Trade crypto, forex, shares and more with AI-powered analysis and round-the-clock access."
 
 export const metadata = {
   metadataBase: new URL('https://mirevuno-ai.com'),
@@ -34,9 +34,9 @@ export const metadata = {
     'Mirevuno AI platform',
     'Mirevuno AI review',
     'AI trading platform',
-    'crypto trading Australia',
+    'crypto trading',
     'automated crypto trading',
-    'AI trading Australia',
+    'AI trading',
     'Bitcoin',
     'Ethereum',
     'Solana',
@@ -64,7 +64,7 @@ const ORG_SCHEMA = {
       url: 'https://mirevuno-ai.com/',
       logo: 'https://mirevuno-ai.com/favicon.svg',
       email: 'support@mirevuno-ai.com',
-      areaServed: 'AU',
+      areaServed: 'Worldwide',
       description: SITE_DESCRIPTION,
     },
     {
@@ -73,7 +73,7 @@ const ORG_SCHEMA = {
       url: 'https://mirevuno-ai.com/',
       name: 'Mirevuno AI',
       publisher: { '@id': 'https://mirevuno-ai.com/#organization' },
-      inLanguage: 'en-AU',
+      inLanguage: 'en',
     },
   ],
 }

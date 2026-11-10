@@ -1,27 +1,19 @@
 import Icon from '../components/Icon'
-import { BENEFITS } from '../data/content'
+import { WHY_CHOOSE_US } from '../data/content'
 
-// Bento layout: the first two benefits span two columns, the rest one.
+// Doc section 5 - why choose us: a 2x2 grid of equal-width cards,
+// with a join CTA below.
 export default function Benefits() {
   return (
     <section className="section" id="benefits">
       <div className="container">
         <div className="section-head" data-reveal>
-          <span className="eyebrow">The advantage</span>
-          <h2>Why traders pick Mirevuno AI</h2>
-          <p>
-            Every part of the experience is built to clear away the obstacles that keep people on
-            the sidelines.
-          </p>
+          <h2>Why Choose Us</h2>
         </div>
 
-        <div className="bento" data-reveal-grid>
-          {BENEFITS.map(({ title, text, icon }, i) => (
-            <div
-              className={`benefit${i < 2 ? ' benefit--lg' : ''}${i === 1 ? ' benefit--accent' : ''}`}
-              data-reveal
-              key={title}
-            >
+        <div className="bento bento--2x2" data-reveal-grid>
+          {WHY_CHOOSE_US.map(({ title, text, icon }) => (
+            <div className="benefit" data-reveal key={title}>
               <span className="benefit__icon" aria-hidden="true">
                 <Icon name={icon} size={24} />
               </span>
@@ -31,6 +23,12 @@ export default function Benefits() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="about-hero__actions" data-reveal>
+          <a className="btn btn--amber" href="#register">
+            Join Mirevuno AI Now
+          </a>
         </div>
       </div>
     </section>

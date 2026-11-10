@@ -42,8 +42,8 @@ export default function Faqs() {
             </h1>
             <p className="hero__sub">
               Whether you are just starting out, managing a portfolio or need account help, the
-              answers to common platform questions are here. Mirevuno AI is built for Australian
-              traders - from newcomers exploring crypto to seasoned investors running a
+              answers to common platform questions are here. Mirevuno AI is built for traders
+              worldwide - from newcomers exploring crypto to seasoned investors running a
               diversified portfolio.
             </p>
 

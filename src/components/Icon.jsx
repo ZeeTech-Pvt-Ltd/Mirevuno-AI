@@ -122,6 +122,26 @@ const PATHS = {
       <path d="M5 4h4l1.5 4.5-2.2 1.6a12.5 12.5 0 0 0 5.6 5.6l1.6-2.2L20 15v4a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 3 6.2 2 2 0 0 1 5 4z" />
     </>
   ),
+  swap: <path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5" />,
+  trendUp: (
+    <>
+      <path d="M3 17l6-6 4 4 8-8" />
+      <path d="M15 7h6v6" />
+    </>
+  ),
+  gem: (
+    <>
+      <path d="M7 4h10l4 6-9 10L3 10l4-6z" />
+      <path d="M3 10h18M12 20L8.5 10M12 20l3.5-10" />
+    </>
+  ),
+  target: (
+    <>
+      <circle cx="12" cy="12" r="8" />
+      <circle cx="12" cy="12" r="3.5" />
+      <path d="M12 4V2M12 22v-2M4 12H2M22 12h-2" />
+    </>
+  ),
 }
 
 export default function Icon({ name, size = 22, strokeWidth = 1.8, filled = false, ...rest }) {

@@ -57,12 +57,12 @@ export const BENEFITS = [
   },
   {
     title: 'Compliance You Can Count On',
-    text: 'Mirevuno AI holds itself to the regulatory standards Australian users are entitled to expect.',
+    text: 'Mirevuno AI holds itself to the regulatory standards users around the world are entitled to expect.',
     icon: 'shield',
   },
   {
     title: 'A Gentle Starting Point',
-    text: 'Create an account and get going from just 347 A$ - an easy, low-pressure way to dip a toe in.',
+    text: 'Create an account and get going from just $347 - an easy, low-pressure way to dip a toe in.',
     icon: 'coins',
   },
   {
@@ -77,56 +77,192 @@ export const BENEFITS = [
   },
   {
     title: 'Support Just a Message Away',
-    text: 'A friendly, Australia-based support team is ready whenever a question pops up.',
+    text: 'A friendly support team is ready whenever a question pops up.',
     icon: 'headset',
   },
 ]
 
+// Security & Transparency - doc section 10
 export const SECURITY_FEATURES = [
   {
-    title: 'Bank-Strength Encryption',
-    text: 'All traffic to our servers travels under 256-bit SSL encryption - the same standard the banks rely on.',
+    title: 'Encrypted data',
+    text: 'Your personal and payment details are protected with strong encryption.',
     icon: 'lock',
   },
   {
-    title: 'Funds Kept Offline',
-    text: 'The vast share of funds - 98% - is held in cold storage, kept completely disconnected from the internet.',
-    icon: 'vault',
-  },
-  {
-    title: 'Two-Factor Sign-In',
-    text: 'Add a second verification layer to every login so your account stays yours alone.',
+    title: 'Two-step verification',
+    text: 'A second login check keeps anyone else out of your account.',
     icon: 'key',
   },
   {
-    title: 'Constant Activity Oversight',
-    text: 'Automated monitoring watches every account at all hours and raises the alarm on anything unusual.',
-    icon: 'eye',
+    title: 'No hidden fees',
+    text: 'You see every charge before you pay.',
+    icon: 'receipt',
   },
   {
-    title: 'Passwords No One Can Read',
-    text: 'Logins are stored as one-way hashes - even our own staff can never view your password.',
-    icon: 'fingerprint',
-  },
-  {
-    title: 'Battle-Tested Infrastructure',
-    text: 'The platform runs on audited, hardened technology already relied on by millions across the world.',
-    icon: 'server',
+    title: 'Your money, your decisions',
+    text: 'Mirevuno AI never opens or closes a trade without your approval.',
+    icon: 'shield',
   },
 ]
 
+// How to Get Started - doc section 6
 export const STEPS = [
   {
-    title: 'Open Your Account',
-    text: 'Your free account is ready in minutes - all we ask for is your name, email and phone number.',
+    title: 'Register',
+    text: 'Fill in your name, email and phone number to create your account.',
   },
   {
-    title: 'Make a Deposit',
-    text: 'Add 347 A$ or more by card, bank transfer or e-wallet.',
+    title: 'Verify',
+    text: 'Upload a valid ID. This one-time check keeps your account and funds safe.',
   },
   {
-    title: 'Start Trading',
-    text: 'Trade BTC, SOL, USDT and beyond - by hand, or with the automation switched on.',
+    title: 'Add funds',
+    text: 'Make your first deposit with a payment method that works for you.',
+  },
+  {
+    title: 'Follow your first signal',
+    text: 'Choose a market, set your risk limits and review your first trade alert.',
+  },
+]
+
+// How Mirevuno AI Signals Work - doc section 3
+export const SIGNAL_STEPS = [
+  {
+    title: 'We study the market',
+    text: 'Our analysts review price trends, key support and resistance levels and market-moving news.',
+  },
+  {
+    title: 'We spot a setup',
+    text: 'When a market lines up with our criteria, we turn it into a clear trade idea.',
+  },
+  {
+    title: 'You receive the alert',
+    text: 'It shows the asset, buy or sell direction, entry price, stop-loss, take-profit and the reason behind it.',
+  },
+  {
+    title: 'You make the call',
+    text: 'Follow the signal, adjust it to your own plan or skip it. The final decision is always yours.',
+  },
+]
+
+// Quick Highlights - doc section 4
+export const HIGHLIGHTS = [
+  {
+    title: 'Four markets, one login',
+    text: 'Crypto, forex, stocks and commodities',
+    icon: 'gauge',
+  },
+  {
+    title: 'Clear explanations',
+    text: 'A short, clear explanation attached to every alert',
+    icon: 'eye',
+  },
+  {
+    title: 'Trade anywhere',
+    text: 'Full access from your phone, tablet or computer',
+    icon: 'chip',
+  },
+  {
+    title: 'Stay in control',
+    text: 'Risk limits that you set and control',
+    icon: 'shield',
+  },
+]
+
+// Why Choose Us - doc section 5
+export const WHY_CHOOSE_US = [
+  {
+    title: 'Written for real people',
+    text: 'We skip the technical jargon and explain each trade idea the way a helpful friend would.',
+    icon: 'smile',
+  },
+  {
+    title: 'Research done for you',
+    text: 'Hours of chart study are boiled down into one simple alert you can read in seconds.',
+    icon: 'chip',
+  },
+  {
+    title: 'Alerts that arrive on time',
+    text: 'Get notified as soon as an opportunity appears, while it still matters.',
+    icon: 'clock',
+  },
+  {
+    title: 'Support that responds',
+    text: 'Reach a real person through live chat or email whenever you have a question.',
+    icon: 'headset',
+  },
+]
+
+// Markets - doc section 7
+export const MARKETS = [
+  {
+    title: 'Crypto',
+    text: 'Receive signals on major digital currencies such as Bitcoin and Ethereum.',
+    icon: 'coins',
+  },
+  {
+    title: 'Forex',
+    text: 'Trade the world’s most active currency pairs, including USD, EUR and GBP.',
+    icon: 'swap',
+  },
+  {
+    title: 'Stocks',
+    text: 'Spot opportunities in shares of leading international companies.',
+    icon: 'trendUp',
+  },
+  {
+    title: 'Commodities',
+    text: 'Catch price moves in gold, silver and oil.',
+    icon: 'gem',
+  },
+]
+
+// Features - doc section 8
+export const PLATFORM_FEATURES = [
+  {
+    title: 'Explained signals',
+    text: 'Every alert tells you what to trade and why, in plain language.',
+    icon: 'eye',
+  },
+  {
+    title: 'Exit levels on every trade',
+    text: 'Stop-loss and take-profit points are set before you enter, so you always know your plan.',
+    icon: 'target',
+  },
+  {
+    title: 'Smart price alerts',
+    text: 'Choose a price level and get notified the moment the market reaches it.',
+    icon: 'bolt',
+  },
+  {
+    title: 'Clean dashboard',
+    text: 'Check your balance, active trades and results in one quick view.',
+    icon: 'gauge',
+  },
+  {
+    title: 'Browser-based access',
+    text: 'No downloads needed. Log in from any device and start trading.',
+    icon: 'chip',
+  },
+]
+
+// Who It's For - doc section 9
+export const AUDIENCE = [
+  {
+    title: 'New traders',
+    text: 'Learn the market one clear, explained signal at a time.',
+    icon: 'gauge',
+  },
+  {
+    title: 'People with full-time jobs',
+    text: 'Spend just a few minutes a day and still stay informed.',
+    icon: 'clock',
+  },
+  {
+    title: 'Experienced traders',
+    text: 'Get a second opinion on your setups and discover opportunities in new markets.',
+    icon: 'star',
   },
 ]
 
@@ -188,30 +324,43 @@ export const BAND_QUOTES = [
   },
 ]
 
+// Home FAQs - doc section 12
 export const FAQS = [
   {
-    q: 'How do I get started with Mirevuno AI?',
-    a: 'Open a free account, deposit funds and you can begin straight away. Trade on your own terms, or switch on the built-in AI engine, which scans the markets and acts on the settings you choose. Your money and your settings remain under your control at all times.',
+    q: 'What is Mirevuno AI?',
+    a: 'Mirevuno AI is a trading signals service. We analyze the markets and send you ready-to-act trade ideas with entry, stop-loss and take-profit levels.',
   },
   {
-    q: 'How is my money protected?',
-    a: 'A series of defences works side by side: 256-bit SSL encryption on every connection, 98% of funds held in offline cold storage, two-step login verification and 24/7 monitoring for unusual activity. Passwords are kept as one-way hashes, so no one - our staff included - can ever read them.',
+    q: 'How is a Mirevuno AI signal different from a random tip?',
+    a: 'Every signal comes with clear exit levels and a written reason, so you understand the trade before you take it.',
   },
   {
-    q: 'How fast can I withdraw my funds?',
-    a: 'Withdrawals can be requested from your dashboard whenever you like. Most are completed within 24–48 hours, and where possible funds go back to the payment method you originally used.',
+    q: 'Can beginners use Mirevuno AI?',
+    a: 'Yes. The alerts are written in simple language, and each one helps you learn how the market works.',
   },
   {
-    q: 'Will I be surprised by hidden fees?',
-    a: 'Never. Any cost linked to a transaction is shown clearly before you confirm it. When a fee applies, you will see the exact figure beforehand - every single time.',
+    q: 'Does Mirevuno AI trade on my account?',
+    a: 'No. You review each signal and decide yourself whether to act on it.',
   },
   {
-    q: 'Do I need experience to begin?',
-    a: 'None at all. The interface was built for newcomers, the minimum deposit is only 347 A$, and the AI engine together with in-platform guides builds your confidence step by step.',
+    q: 'Which markets can I trade?',
+    a: 'Crypto, forex, stocks and commodities, all from one account.',
   },
   {
-    q: 'Which markets are available to trade?',
-    a: 'One account opens the door to a wide set of instruments - shares, forex, commodities, precious metals, CFDs and cryptocurrencies.',
+    q: 'Is there an app I need to install?',
+    a: 'No. Mirevuno AI works in your web browser on any phone, tablet or computer.',
+  },
+  {
+    q: 'What is the minimum amount to start?',
+    a: 'You can open an account with $347.',
+  },
+  {
+    q: 'How long does a withdrawal take?',
+    a: 'Most withdrawals are completed within 24–48 hours.',
+  },
+  {
+    q: 'Is it possible to lose money?',
+    a: 'Yes. All trading involves risk. Only trade with money you can afford to lose.',
   },
 ]
 
@@ -237,7 +386,7 @@ export const FAQS_PAGE = [
   },
   {
     q: 'What fees or costs apply?',
-    a: 'Fee details appear clearly before you go ahead. Registration costs nothing, though other charges may apply depending on the service or payment method. Starting requires a minimum deposit of 347 A$ - options may include credit cards, bank transfers and PayPal.',
+    a: 'Fee details appear clearly before you go ahead. Registration costs nothing, though other charges may apply depending on the service or payment method. Starting requires a minimum deposit of $347 - options may include credit cards, bank transfers and PayPal.',
   },
   {
     q: 'Is prior experience required?',

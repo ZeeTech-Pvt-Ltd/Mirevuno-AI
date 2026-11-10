@@ -440,6 +440,10 @@ input {
   font-size: clamp(15px, 1.35vw, 17px);
 }
 
+.hero__cta {
+  margin-top: 28px;
+}
+
 .hero__points {
   margin-top: 30px;
   display: flex;
@@ -851,31 +855,6 @@ input {
   margin-top: 16px;
   color: var(--ink-muted);
   font-size: 16px;
-}
-
-.about-what__chips {
-  margin-top: 22px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  list-style: none;
-  padding: 0;
-}
-
-.about-what__chips li {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 8px 14px;
-  border-radius: 999px;
-  background: var(--violet-soft);
-  color: var(--violet-soft-ink);
-  font-size: 13.5px;
-  font-weight: 600;
-}
-
-.about-what__chips svg {
-  color: var(--violet);
 }
 
 .about-what__aside {

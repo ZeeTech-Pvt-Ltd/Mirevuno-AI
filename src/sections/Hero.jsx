@@ -29,9 +29,15 @@ export default function Hero() {
               </span>
             ))}
           </div>
+
+          <div className="hero__cta">
+            <a className="btn btn--amber" href="#hero-form">
+              Open Your Free Account
+            </a>
+          </div>
         </div>
 
-        <div className="hero__form">
+        <div className="hero__form" id="hero-form">
           <RegistrationForm idPrefix="hero" title="Open Your Free Account" />
         </div>
       </div>

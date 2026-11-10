@@ -1,7 +1,5 @@
-import Icon from '../components/Icon'
-
-// Doc section 2 - definition card with the alert components as chips
-// and the new-trader questions highlighted in a dark aside panel.
+// Doc section 2 - definition card with the new-trader questions
+// highlighted in a dark aside panel.
 export default function About() {
   return (
     <section className="section" id="about">
@@ -15,24 +13,6 @@ export default function About() {
               price, stop-loss, take-profit target and a short explanation, while you keep complete
               control over whether and when to trade.
             </p>
-            <ul className="about-what__chips">
-              <li>
-                <Icon name="check" size={14} strokeWidth={2.5} />
-                Entry price
-              </li>
-              <li>
-                <Icon name="check" size={14} strokeWidth={2.5} />
-                Stop-loss
-              </li>
-              <li>
-                <Icon name="check" size={14} strokeWidth={2.5} />
-                Take-profit target
-              </li>
-              <li>
-                <Icon name="check" size={14} strokeWidth={2.5} />
-                Short explanation
-              </li>
-            </ul>
           </div>
 
           <div className="about-what__aside">
